@@ -71,3 +71,116 @@ summation(2) -> 3
 summation(8) -> 36
 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8
 ```
+# Are you playing Banjo? 
+
+Create a function which answers the question "Are you playing banjo?".
+If your name starts with the letter "R" or lower case "r", you are playing banjo!
+
+The function takes a name as its only argument, and returns one of the following strings:
+
+```
+name + " plays banjo" 
+name + " does not play banjo"
+```
+Names given are always valid strings.
+# Divisible By 
+Complete the function which takes two arguments and returns all numbers which are divisible by the given divisor. First argument is an array of numbers and the second is the divisor.
+
+Example
+```
+divisibleBy([1, 2, 3, 4, 5, 6], 2) == [2, 4, 6]
+# First Non-Consecutive Number
+
+Your task is to find the first element of an array that is not consecutive.
+
+By not consecutive we mean not exactly 1 larger than the previous element of the array.
+
+E.g. If we have an array [1,2,3,4,6,7,8] then 1 then 2 then 3 then 4 are all consecutive but 6 is not, so that's the first non-consecutive number.
+
+If the whole array is consecutive then return null
+```
+# How Good are You really
+
+There was a test in your class and you passed it. Congratulations!
+But you're an ambitious person. You want to know if you're better than the average student in your class.
+
+You receive an array with your peers' test scores. Now calculate the average and compare your score!
+
+Return True if you're better, else False!
+# Messi goals function
+
+Messi is a soccer player with goals in three leagues:
+
+- LaLiga
+- Copa del Rey
+- Champions
+
+Complete the function to return his total number of goals in all three leagues.
+
+Note: the input will always be valid.
+
+For example:
+```
+5, 10, 2  -->  17
+```
+# No Zeroes for Heroes: 
+
+Numbers ending with zeros are boring.
+
+They might be fun in your world, but not here.
+
+Get rid of them. Only the ending ones.
+
+```
+1450 -> 145
+960000 -> 96
+1050 -> 105
+-1050 -> -105
+```
+
+Zero alone is fine, don't worry about it. Poor guy anyway
+# Remove String Spaces
+
+Simple, remove the spaces from the string, then return the resultant string.
+# Sum of Mixed Arrays
+
+Given an array of integers as strings and numbers, return the sum of the array values as if all were numbers.
+
+Return your answer as a number.
+# Welcome 
+
+Your start-up's BA has told marketing that your website has a large audience in Scandinavia and surrounding countries. Marketing thinks it would be great to welcome visitors to the site in their own language. Luckily you already use an API that detects the user's location, so this is an easy win.
+
+The Task
+Think of a way to store the languages as a database (eg an object). The languages are listed below so you can copy and paste!
+Write a 'welcome' function that takes a parameter 'language' (always a string), and returns a greeting - if you have it in your database. It should default to English if the language is not in the database, or in the event of an invalid input.
+
+The Database
+
+```
+english: "Welcome",
+czech: "Vitejte",
+danish: "Velkomst",
+dutch: "Welkom",
+estonian: "Tere tulemast",
+finnish: "Tervetuloa",
+flemish: "Welgekomen",
+french: "Bienvenue",
+german: "Willkommen",
+irish: "Failte",
+italian: "Benvenuto",
+latvian: "Gaidits",
+lithuanian: "Laukiamas",
+polish: "Witamy",
+spanish: "Bienvenido",
+swedish: "Valkommen",
+welsh: "Croeso"
+```
+
+Possible invalid inputs include:
+
+```
+IP_ADDRESS_INVALID - not a valid ipv4 or ipv6 ip address
+IP_ADDRESS_NOT_FOUND - ip address not in the database
+IP_ADDRESS_REQUIRED - no ip address was supplied
+```
