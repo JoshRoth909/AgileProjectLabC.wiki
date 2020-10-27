@@ -1,0 +1,4 @@
+- when given an empty array = Expectation is empty
+- when given an array of zeros = Expectation is an array of zeros
+- when given an array of negative numbers = Expectation is an array of negative numbers
+- when given an array of positive numbers = Expectation is an array of positive numbers
