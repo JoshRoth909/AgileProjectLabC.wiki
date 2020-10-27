@@ -1,3 +1,5 @@
+
+***
 Create a function that checks if a number n is divisible by two numbers x AND y. 
 All inputs are positive, non-zero digits.
 
@@ -9,4 +11,10 @@ Examples:
 
 Test Plan
 
-...
+
+// * When given a certain value for number n , it will be divisible by number x  and be true.
+// * When given a certain value for number n , it will be divisible by number y  and be true.
+// * When given a certain value for number n , it will not be divisible by number x  and be false.
+// * When given a certain value for number n , it will not be divisible by number y  and be false.
+
+ 
