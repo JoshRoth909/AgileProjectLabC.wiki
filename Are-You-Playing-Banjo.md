@@ -17,5 +17,5 @@ Names given are always valid strings.
 - when given a string starting with a number, expect:  " /*number*/ does not play banjo"
 - when given a string starting with a symbol, expect:  "/*symbol*/ does not play banjo"
 - when given a string starting with a letter other than r or R, expect: name + " does not play banjo" 
-- when given a string starting with a r, expect: name + " does not play banjo"
-- when given a string starting with a R, expect: name + " does not play banjo"
+- when given a string starting with a r, expect: name + " plays banjo"
+- when given a string starting with a R, expect: name + " plays banjo"
